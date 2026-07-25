@@ -1,5 +1,17 @@
 # Medplum MCP Server
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> This project was an early experiment: a standalone proxy server that put a Model Context Protocol (MCP) interface in front of a Medplum server. It served its purpose, and MCP support now ships directly in the Medplum server itself — no proxy required.
+>
+> Use the built-in support instead:
+>
+> - 📖 **Docs:** [Medplum MCP documentation](https://www.medplum.com/docs/ai/mcp)
+> - 💻 **Code:** [github.com/medplum/medplum](https://github.com/medplum/medplum)
+>
+> The rest of this README is preserved for historical reference.
+
 Demo MCP server that proxies requests to Medplum, allowing you to use the Model Context Protocol (MCP) with Medplum's FHIR data.
 
 What is [Model Context Protocol (MCP)](https://modelcontextprotocol.org/)?
